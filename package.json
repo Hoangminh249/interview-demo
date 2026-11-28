@@ -1,0 +1,12 @@
+{
+  "name": "mtc-interview-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sandbox minh hoa quy trinh BUILD - TEST - REVIEW - DEPLOY; khong phai source Maximum/CRM.",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/domain.js && node --check src/app.js",
+    "demo": "node src/app.js"
+  },
+  "engines": { "node": ">=22" }
+}
